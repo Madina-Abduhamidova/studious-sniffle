@@ -107,9 +107,11 @@ button {
 }
 
 .countries {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  display: flex;
+  justify-content: center;
+  align-items: center;
   gap: 35px;
+  flex-wrap: wrap;
 }
 
 .country {
